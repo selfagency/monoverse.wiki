@@ -1,3 +1,3 @@
 - [Webhooks](webhooks)
-- [Serverless functions](serverless-functions]
+- [Serverless functions](serverless-functions)
 - [Crontab](crontab)
