@@ -1,3 +1,3 @@
 Welcome to the Monoverse wiki!
 
-[Service topology](Service-Toplogy)
+[Service topology](Service-Topology)
