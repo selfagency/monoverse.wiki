@@ -1,6 +1,6 @@
-- [PIM](pim)
 - [Settings UI](settings-ui)
-- [Static Hosting](static-hosting)
 - [Microblog](microblog)
 - [Feed reader](feed-reader)
 - [Chat client](chat-client)
+- [PIM](pim)
+- [Static Hosting](static-hosting)
