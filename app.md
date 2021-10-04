@@ -1,6 +1,36 @@
 - [Settings UI](settings-ui)
 - [Microblog](microblog)
+  - Publishing Protocols
+    - Diaspora
+    - Atom/RSS
+    - Smart Contracts
+    - ActivityPub
+    - Webmentions
+    - Gemini
+    - JSON Feed
+    - Scuttlebutt
+    - OpenGraph
+    - Sitemap.xml
+    - Email
 - [Feed reader](feed-reader)
+  - Subscription protocols
+    - Diaspora
+    - Atom/RSS
+    - Smart Contracts
+    - ActivityPub
+    - Webmentions
+    - JSON Feed
+    - Scuttlebutt
+    - Email
 - [Chat client](chat-client)
+  - Protocols
+    - WebRTC
+    - Mumble
+    - IRC
+    - Scuttlebutt
+    - Matrix
+    - XMPP
+    - Email
 - [PIM](pim)
 - [Static Hosting](static-hosting)
+
