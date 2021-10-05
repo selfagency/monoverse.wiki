@@ -32,4 +32,4 @@ There is a place for a multiuser edition, to come at a later phase, which will p
 - Support for SMB and Git.
 - Network filter and traffic analysis.
 
-However, as the goal is to keep the
+However the present goal is to focus on the individual use case.
