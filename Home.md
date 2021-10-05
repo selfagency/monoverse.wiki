@@ -1,8 +1,6 @@
 Welcome to the Monoverse wiki!
 
 - [Philosophy](philosophy)
-  - [Ideological](ideological)
-  - [Technical](technical)
 
 - [Service topology](services)
   - [Identity](identity)
