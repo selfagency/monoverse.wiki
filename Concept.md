@@ -4,7 +4,7 @@ Monoverse aims to lower the barriers to decentralization by creating a convenien
 
 One major difference between Monoverse and other projects in the ActivityPub ecosystem, or "Fediverse," is that Monoverse is designed with zero trust in mind and is therefore intended to serve only one person per instance. This choice was inspired in large part by Thomas Sileo's [Microblog.pub](https://github.com/tsileo/microblog.pub). Services such as Mastodon and Diaspora are geared towards hosting entire communities with hundreds and thousands of users. In addition to the cost and maintenance burden administrators bear under this model, they also have access to and legal responsibility for individuals' private credentials and conversations. In a one-person-per-instance model, each individual becomes responsible for their own credentials and their own data, neither of which leave their Monoverse. Application developers are then free to use the distributed authentication and data storage system of their choice (such as IndieAuth, Solid, remoteStorage, and Ethereum) to grant access to their services.
 
-Monoverse's secure service cluster, which can be packaged as a virtual machine image, container cluster, or disk image, is comprised of free and open-source software which will provide:
+Monoverse's secure service cluster, which can be packaged as a virtual machine image, container pods, or disk image, is comprised of free and open-source software which will provide:
 
 - A secure VPN ingress to one's private Monoverse. 
 - A [distributed file system](https://github.com/chrislusf/seaweedfs/) with support for remote access via Fuse, WebDav, or the S3 API replicated onto the [IPFS](https://ipfs.io/) network and optionally one's S3-compatible provider of choice.
