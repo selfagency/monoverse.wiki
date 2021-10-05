@@ -1,6 +1,6 @@
 Welcome to the Monoverse wiki!
 
-- [Philosophy](philosophy)
+- [Concept](concept)
 
 - [Service topology](services)
   - [Identity](identity)
