@@ -12,6 +12,7 @@ Monoverse's secure service cluster is comprised of free and open-source software
 - An identity server with support for [OpenID](https://openid.net/), [IndieAuth](https://indieauth.net/), [Webfinger](https://datatracker.ietf.org/doc/html/rfc7033), [FOAF](http://www.foaf-project.org/), [Solid](https://solidproject.org/), and [remoteStorage](https://remotestorage.io).
 - A crypto wallet with support for Ethereum, Cosmos, and Stellar-compatible dapps and web payments.
 - An [email server](https://docker-mailserver.github.io/docker-mailserver/) with support for SMTP, IMAP, DKIM, DMARC, SPF, and autodiscovery.
+- A CalDAV/CardDAV server for contact and calendar management.
 - A personal media server with support for DLNA and BitTorrent transfers.
 - An automation server with support for webhook-triggered serverless functions and a user-managed crontab.
 - And the pièce de résistance: A web application server which consists of a single platform for managing one's public profile, personal microblog, static website, universal inbox (for email and feeds), chats, personal information (contacts, calendar, notes, passwords, dapp connections), payments, torrents, and automations. 
