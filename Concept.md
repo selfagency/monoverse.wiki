@@ -6,7 +6,7 @@ One major difference between Monoverse and other projects in the ActivityPub eco
 
 Monoverse's secure service cluster, which can be packaged as a virtual machine image, container pods, or disk image, is comprised of free and open-source software which will provide:
 
-- A secure VPN ingress to one's private Monoverse. 
+- A secure VPN ingress to one's private Monoverse with encrypted egress to the Internet. 
 - A [distributed file system](https://github.com/chrislusf/seaweedfs/) with support for remote access via Fuse, WebDAV, or the S3 API, automatically replicated and pinned to the [IPFS](https://ipfs.io/) network and optionally one's S3-compatible provider of choice.
 - A [distributed database system](https://www.cockroachlabs.com/) for internal application data.
 - An identity server with support for [OpenID](https://openid.net/), [IndieAuth](https://indieauth.net/), [Webfinger](https://datatracker.ietf.org/doc/html/rfc7033), [FOAF](http://www.foaf-project.org/), [Solid](https://solidproject.org/), and [remoteStorage](https://remotestorage.io).
