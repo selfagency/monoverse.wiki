@@ -12,6 +12,7 @@ Available as a virtual machine image, container pod, or disk image installable t
 - An [email server](https://docker-mailserver.github.io/docker-mailserver/) with support for SMTP, IMAP, spam and virus filtering, DKIM, DMARC, SPF, and autodiscovery.
 - A CalDAV/CardDAV server for calendar and contact management.
 - A personal media server with support for DLNA and BitTorrent transfers.
+- An archival tool for storing, viewing, and sharing content migrated from Facebook, Instagram, and Twitter.
 - An automation server with support for webhook-triggered serverless functions and a user-managed crontab.
 - And the pièce de résistance: A web application server which consists of a single platform for managing one's public profile, personal microblog, static website, universal inbox (for email and feeds), chats, personal information (contacts, calendar, notes, passwords), payments, torrents, automations, files, and Dapp connections/configurations. (An authenticated VPN user can access these services on their standard ports using the application of their choice.)
 
