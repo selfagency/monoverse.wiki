@@ -5,15 +5,15 @@ Monoverse aims to lower the barriers to decentralization by creating a convenien
 Available as a virtual machine image, container pod, or disk image installable to a microcomputer and comprised of free and open-source software, Monoverse's secure service cluster provides:
 
 - A secure VPN ingress to one's private Monoverse with encrypted egress to the Internet. 
-- A [distributed file system](https://github.com/chrislusf/seaweedfs/) with support for remote access via Fuse, WebDAV, or the S3 API, automatically replicated and pinned to the [IPFS](https://ipfs.io/) network and optionally one's S3-compatible provider of choice.
-- A [distributed database system](https://www.cockroachlabs.com/) for internal application data.
+- An encrypted [distributed file system](https://github.com/chrislusf/seaweedfs/) with support for remote access via Fuse, WebDAV, or the S3 API, automatically replicated and pinned to the [IPFS](https://ipfs.io/) network and optionally one's S3-compatible provider of choice.
+- An encrypted [distributed database system](https://www.cockroachlabs.com/) for internal application data.
 - An identity server with support for [OpenID](https://openid.net/), [IndieAuth](https://indieauth.net/), [Webfinger](https://datatracker.ietf.org/doc/html/rfc7033), [FOAF](http://www.foaf-project.org/), [Solid](https://solidproject.org/), and [remoteStorage](https://remotestorage.io).
 - A crypto wallet with support for Ethereum, Cosmos, and Stellar-compatible Dapps and web payments.
 - An [email server](https://docker-mailserver.github.io/docker-mailserver/) with support for SMTP, IMAP, spam and virus filtering, DKIM, DMARC, SPF, and autodiscovery.
 - A CalDAV/CardDAV server for calendar and contact management.
 - A personal media server with support for DLNA and BitTorrent transfers.
 - An automation server with support for webhook-triggered serverless functions and a user-managed crontab.
-- And the pièce de résistance: A web application server which consists of a single platform for managing one's public profile, personal microblog, static website, universal inbox (for email and feeds), chats, personal information (contacts, calendar, notes, passwords), payments, torrents, automations, and Dapp connections/configurations. 
+- And the pièce de résistance: A web application server which consists of a single platform for managing one's public profile, personal microblog, static website, universal inbox (for email and feeds), chats, personal information (contacts, calendar, notes, passwords), payments, torrents, automations, files, and Dapp connections/configurations. 
 
 All services come preconfigured with optimal security settings that more sophisticated users can directly alter via secure shell. End-users have an installer to guide them through the installation and configuration processes on their devices. The distributed file and database systems allow for replication across data centers and availability zones for failover in the event of service disruption.
 
