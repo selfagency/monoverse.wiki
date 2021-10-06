@@ -1,1 +1,1 @@
-![monoverse-diagram drawio](https://user-images.githubusercontent.com/2541728/135804821-5116de2b-5d84-46ae-9eb4-bd3b9c919682.png)
+![monoverse-diagram](https://user-images.githubusercontent.com/2541728/136134810-85023d05-b013-4708-b71e-0fd94bda2acb.png)
