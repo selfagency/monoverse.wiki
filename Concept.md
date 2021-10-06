@@ -15,7 +15,7 @@ Available as a virtual machine image, container pod, or disk image installable t
 - An automation server with support for webhook-triggered serverless functions and a user-managed crontab.
 - And the pièce de résistance: A web application server which consists of a single platform for managing one's public profile, personal microblog, static website, universal inbox (for email and feeds), chats, personal information (contacts, calendar, notes, passwords), payments, torrents, automations, files, and Dapp connections/configurations. (An authenticated VPN user can access these services on their standard ports using the application of their choice.)
 
-![monoverse-diagram (2)](https://user-images.githubusercontent.com/2541728/136135697-d7924ac9-952e-4f9c-a657-9ff31b61b346.png)
+![monoverse-diagram (3)](https://user-images.githubusercontent.com/2541728/136136194-4ce5a27b-a41e-41d8-a506-2fc0f3399255.png)
 
 All services come preconfigured with optimal security settings that more sophisticated users can alter as they see fit. An installer will guide users through the installation and configuration processes on their devices. The distributed file and database systems allow for replication across data centers and availability zones for failover in the event of service disruption.
 
