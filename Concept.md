@@ -28,7 +28,7 @@ One significant difference between Monoverse and other projects in the ActivityP
 There is a place for a multiuser edition to come at a later phase, which will potentially be made available as a commercial product to support the development of the open-source project. The multiuser edition would enable:
 
 - Multiple users (obviously).
-- Active Directory with support.
+- Active Directory.
 - Support for SMB and Git.
 - Network filter and traffic analysis.
 
