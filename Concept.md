@@ -11,7 +11,7 @@ Monoverse's secure service cluster, which can be packaged as a virtual machine i
 - A [distributed database system](https://www.cockroachlabs.com/) for internal application data.
 - An identity server with support for [OpenID](https://openid.net/), [IndieAuth](https://indieauth.net/), [Webfinger](https://datatracker.ietf.org/doc/html/rfc7033), [FOAF](http://www.foaf-project.org/), [Solid](https://solidproject.org/), and [remoteStorage](https://remotestorage.io).
 - A crypto wallet with support for Ethereum, Cosmos, and Stellar-compatible dapps and web payments.
-- An [email server](https://docker-mailserver.github.io/docker-mailserver/) with support for SMTP, IMAP, DKIM, DMARC, SPF, and autodiscovery.
+- An [email server](https://docker-mailserver.github.io/docker-mailserver/) with support for SMTP, IMAP, spam and virus filtering, DKIM, DMARC, SPF, and autodiscovery.
 - A CalDAV/CardDAV server for calendar and contact management.
 - A personal media server with support for DLNA and BitTorrent transfers.
 - An automation server with support for webhook-triggered serverless functions and a user-managed crontab.
