@@ -11,7 +11,7 @@ Available as a virtual machine image, container pod, or disk image installable t
 - A crypto wallet with support for Ethereum, Cosmos, and Stellar-compatible Dapps and web payments.
 - An [email server](https://docker-mailserver.github.io/docker-mailserver/) with support for SMTP, IMAP, spam and virus filtering, DKIM, DMARC, SPF, and autodiscovery.
 - A CalDAV/CardDAV server for calendar and contact management.
-- A personal media server with support for DLNA and BitTorrent transfers.
+- A personal media server with support for [DLNA](https://spirespark.com/dlna/guidelines/) and BitTorrent transfers.
 - An archival tool for storing, viewing, and sharing content migrated from Facebook, Instagram, and Twitter.
 - An automation server with support for webhook-triggered serverless functions and a user-managed crontab.
 - And the pièce de résistance: A web application server which consists of a single platform for managing one's public profile, personal microblog, static website, universal inbox (for email and feeds), chats, personal information (contacts, calendar, notes, passwords), payments, torrents, automations, files, and Dapp connections/configurations. (An authenticated VPN user can access these services on their standard ports using the application of their choice.)
@@ -31,8 +31,13 @@ One significant difference between Monoverse and other projects in the ActivityP
 There is a place for a multiuser edition to come at a later phase, which will potentially be made available as a commercial product to support the development of the open-source project. The multiuser edition would enable:
 
 - Multiple users (obviously).
-- Active Directory.
-- Support for SMB and Git.
+- Support for SMB and LDAP.
+- Git repository hosting.
+- Group blog.
+- Team wiki.
+- Kanban boards.
+- Shared secrets.
+- Collaborative editing.
 - Network filter and traffic analysis.
 
 However, the present goal is to focus on the individual use case.
