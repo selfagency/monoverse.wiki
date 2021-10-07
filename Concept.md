@@ -34,10 +34,11 @@ There is a place for a multiuser edition to come at a later phase, which will po
 - Support for SMB and LDAP.
 - Git repository hosting.
 - Group blog.
+- Collaborative document editing.
+- Shared contacts and calendars.
+- Shared secrets.
 - Team wiki.
 - Kanban boards.
-- Shared secrets.
-- Collaborative editing.
 - Network filter and traffic analysis.
 
 However, the present goal is to focus on the individual use case.
