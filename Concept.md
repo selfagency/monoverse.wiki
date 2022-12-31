@@ -8,7 +8,7 @@ Available as a virtual machine image, container pod, or disk image installable t
 - An encrypted [distributed file system](https://github.com/chrislusf/seaweedfs/) with support for remote access via Fuse, WebDAV, or the S3 API, automatically replicated and pinned to the [IPFS](https://ipfs.io/) network and optionally one's S3-compatible provider of choice.
 - An encrypted [distributed database system](https://www.cockroachlabs.com/) for internal application data.
 - An identity server with support for [OpenID](https://openid.net/), [IndieAuth](https://indieauth.net/), [Webfinger](https://datatracker.ietf.org/doc/html/rfc7033), [FOAF](http://www.foaf-project.org/), [Solid](https://solidproject.org/), and [remoteStorage](https://remotestorage.io).
-- A crypto wallet with support for Ethereum, Cosmos, and Stellar-compatible Dapps and web payments.
+- A crypto wallet with support for Ethereum dApps and web payments.
 - An [email server](https://docker-mailserver.github.io/docker-mailserver/) with support for SMTP, IMAP, spam and virus filtering, DKIM, DMARC, SPF, and autodiscovery.
 - A CalDAV/CardDAV server for calendar and contact management.
 - A personal media server with support for [DLNA](https://spirespark.com/dlna/guidelines/), Airplay, Chromecast, Sonos, and BitTorrent transfers.
